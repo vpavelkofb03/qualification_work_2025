@@ -1,0 +1,29 @@
+{
+    "name": "Тест Тестович",
+    "level": 3,
+    "badges": [
+        "PERFECT_TEST",
+        "TIMED_TEST_PASSED",
+        "FIRST_TEST_COMPLETED",
+        "FLAWLESS_VICTORY",
+        "SPRINT_MASTER",
+        "BADGE_COLLECTOR",
+        "LEVEL_NOVICE",
+        "TOP_ACHIEVER",
+        "LEVEL_INTERMEDIATE"
+    ],
+    "attempts": {
+        "Тестовий тест": {
+            "attempts": [
+                100
+            ],
+            "best_score": 100
+        },
+        "Вебконтент": {
+            "attempts": [
+                100
+            ],
+            "best_score": 100
+        }
+    }
+}

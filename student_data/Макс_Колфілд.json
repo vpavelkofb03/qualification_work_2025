@@ -1,0 +1,49 @@
+{
+    "name": "Макс Колфілд",
+    "level": 4,
+    "badges": [
+        "PERFECT_TEST",
+        "TIMED_TEST_PASSED",
+        "FIRST_TEST_COMPLETED",
+        "FLAWLESS_VICTORY",
+        "SPRINT_MASTER",
+        "BADGE_COLLECTOR",
+        "LEVEL_NOVICE",
+        "KNOWLEDGE_MARATHON",
+        "TOP_ACHIEVER",
+        "LEVEL_INTERMEDIATE",
+        "LEVEL_EXPERT"
+    ],
+    "attempts": {
+        "Тест з інформатики": {
+            "attempts": [
+                100
+            ],
+            "best_score": 100
+        },
+        "Вебконтент": {
+            "attempts": [
+                80
+            ],
+            "best_score": 80
+        },
+        "Штучний інтелект у створенні контенту": {
+            "attempts": [
+                100
+            ],
+            "best_score": 100
+        },
+        "Тестовий тест": {
+            "attempts": [
+                50
+            ],
+            "best_score": 50
+        },
+        "Публікація вебсайту": {
+            "attempts": [
+                100
+            ],
+            "best_score": 100
+        }
+    }
+}
